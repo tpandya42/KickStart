@@ -6,7 +6,9 @@
     "dev": "turbo run dev",
     "build": "turbo run build",
     "lint": "turbo run lint",
-    "typecheck": "turbo run typecheck"
+    "typecheck": "turbo run typecheck",
+	"format": "biome format --write .",
+	"check": "biome check ."
   },
   "packageManager": "pnpm@10.20.0",
   "devDependencies": {
