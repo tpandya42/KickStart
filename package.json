@@ -1,18 +1,19 @@
 {
-  "name": "KickStart",
-  "version": "1.0.0",
-  "private": true,
-  "scripts": {
-    "dev": "turbo run dev",
-    "build": "turbo run build",
-    "lint": "turbo run lint",
-    "typecheck": "turbo run typecheck",
-	"format": "biome format --write .",
-	"check": "biome check ."
-  },
-  "packageManager": "pnpm@10.20.0",
-  "devDependencies": {
-    "@biomejs/biome": "^2.5.5",
-    "turbo": "^2.10.5"
-  }
+	"name": "KickStart",
+	"version": "1.0.0",
+	"private": true,
+	"scripts": {
+		"dev": "turbo run dev",
+		"build": "turbo run build",
+		"lint": "turbo run lint",
+		"typecheck": "turbo run typecheck",
+		"format": "biome format --write .",
+		"check": "biome check ."
+	},
+	"packageManager": "pnpm@10.20.0",
+	"devDependencies": {
+		"@KickStart/biome-config": "workspace:*",
+		"@biomejs/biome": "^2.5.5",
+		"turbo": "^2.10.5"
+	}
 }
