@@ -36,6 +36,12 @@ importers:
         specifier: ^7.8.1
         version: 7.8.2
     devDependencies:
+      '@KickStart/biome-config':
+        specifier: workspace:*
+        version: link:../../packages/biome-config
+      '@KickStart/typescript-config':
+        specifier: workspace:*
+        version: link:../../packages/typescript-config
       '@eslint/eslintrc':
         specifier: ^3.2.0
         version: 3.3.6
@@ -118,6 +124,12 @@ importers:
         specifier: 19.2.4
         version: 19.2.4(react@19.2.4)
     devDependencies:
+      '@KickStart/biome-config':
+        specifier: workspace:*
+        version: link:../../packages/biome-config
+      '@KickStart/typescript-config':
+        specifier: workspace:*
+        version: link:../../packages/typescript-config
       '@tailwindcss/postcss':
         specifier: ^4
         version: 4.3.3
